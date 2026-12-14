@@ -22,6 +22,10 @@
 	path = tidygenclust
 	url = https://github.com/EvolEcolGroup/tidygenclust
 	branch = main
+[submodule "tidygensel"]
+	path = tidygensel
+	url = https://github.com/EvolEcolGroup/tidygensel
+	branch = dev
 [submodule "tidypopgen"]
 	path = tidypopgen
 	url = https://github.com/EvolEcolGroup/tidypopgen
