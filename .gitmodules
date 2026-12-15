@@ -25,7 +25,7 @@
 [submodule "tidygensel"]
 	path = tidygensel
 	url = https://github.com/EvolEcolGroup/tidygensel
-	branch = dev
+	branch = main
 [submodule "tidypopgen"]
 	path = tidypopgen
 	url = https://github.com/EvolEcolGroup/tidypopgen
@@ -34,3 +34,7 @@
 	path = tidysdm
 	url = https://github.com/EvolEcolGroup/tidysdm
 	branch = dev
+[submodule "tidytracks"]
+	path = tidytracks
+	url = https://github.com/EvolEcolGroup/tidytracks
+	branch = main
