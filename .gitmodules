@@ -14,6 +14,10 @@
 	path = geoGraph
 	url = https://github.com/EvolEcolGroup/geograph
 	branch = main
+[submodule "move2utils"]
+	path = move2utils
+	url = https://github.com/move2universe/move2utils
+	branch = main
 [submodule "pastclim"]
 	path = pastclim
 	url = https://github.com/EvolEcolGroup/pastclim
